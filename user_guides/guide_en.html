@@ -1,76 +1,161 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DeepBoardGO Basic Controls Guide</title>
-    <meta name="description" content="Basic mouse controls, AI analysis controls, and board settings for DeepBoardGO.">
-    <link rel="stylesheet" href="guide_styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User Guide · DeepBoardGO</title>
+<meta name="description" content="Enter the game room to play both sides, face an AI opponent or review a saved game.">
+<link rel="stylesheet" href="guide_styles.css">
 </head>
 <body>
-<main class="guide-page">
-    <nav class="language-nav" aria-label="Guide language navigation">
-        <a href="index.html">All guides</a>
-        <a href="guide_zh-Hans.html" lang="zh-Hans">简体中文</a>
-        <a href="guide_zh-Hant.html" lang="zh-Hant">繁體中文</a>
-        <a href="guide_ja.html" lang="ja">日本語</a>
-        <a href="guide_ko.html" lang="ko">한국어</a>
-    </nav>
-
-    <article>
-        <h1>DeepBoardGO Basic Controls Guide</h1>
-        <p>This short guide covers the main mouse controls and a few useful settings for playing and reviewing games in DeepBoardGO.</p>
-
-        <div class="platform-icons" aria-label="Supported desktop platforms">
-            <span class="platform-icon platform-windows">Windows</span>
-            <span class="platform-icon platform-mac">macOS</span>
-            <span class="platform-icon platform-linux">Linux</span>
-        </div>
-
-        <h2>Camera Controls</h2>
-        <ul>
-            <li><span class="control-icon mouse-icon left-button" aria-hidden="true"><span></span></span><strong>Hold Left Mouse Button + Drag</strong>: Change the viewing angle around the board.</li>
-            <li><span class="control-icon mouse-icon right-button" aria-hidden="true"><span></span></span><strong>Hold Right Mouse Button + Drag</strong>: Move the camera position across the board.</li>
-            <li><span class="control-icon mouse-icon wheel-button" aria-hidden="true"><span></span></span><strong>Mouse Wheel</strong>: Zoom in or out.</li>
-        </ul>
-        <p>These controls let you quickly switch between a close study view, a full-board view, and a more cinematic 3D angle.</p>
-
-        <h2>AI Analysis Controls</h2>
-        <p>When <strong>AI Analysis</strong> is enabled, suggested moves appear directly on the board.</p>
-        <ul>
-            <li><span class="control-icon hover-stone-icon" aria-hidden="true"><span></span></span><strong>Hover over a suggested stone</strong> to preview its PV/follow-up sequence.</li>
-            <li><span class="control-icon mouse-icon left-button" aria-hidden="true"><span></span></span><strong>Hold the left mouse button on a suggested stone</strong> to request more PV moves.</li>
-            <li><span class="control-icon progress-icon" aria-hidden="true"></span>Keep holding until the progress indicator completes.</li>
-        </ul>
-        <p>This is useful when you want to look deeper into one AI recommendation without changing the current board position.</p>
-
-        <h2>Advanced Board Settings</h2>
-        <p>Open <strong>Advanced Board Settings</strong> to customize the board appearance and viewing experience.</p>
-        <p>You can adjust options such as:</p>
-        <ul>
-            <li>Board base color</li>
-            <li>Grid color</li>
-            <li>Wood type and board texture</li>
-            <li>Bowl appearance</li>
-            <li>Stone set, thickness, and spacing</li>
-            <li>Board margin and thickness</li>
-            <li>Camera presets: Top, Angle, and Low</li>
-            <li>Lighting, background, and visual effects</li>
-        </ul>
-        <p>Use these settings to create a board style that is comfortable for study, screenshots, or long review sessions.</p>
-
-        <h2 class="deck-heading"><img src="steamdeck_deep_board_go.png" alt="" aria-hidden="true">Steam Deck Controls</h2>
-        <p>Deep Board Go is playable on Steam Deck.</p>
-        <ul>
-            <li><span class="control-icon deck-control deck-screen-tap" aria-hidden="true"></span><strong>Touch screen</strong>: Select menu items.</li>
-            <li><span class="control-icon deck-control deck-screen-rotate" aria-hidden="true"></span><strong>Touch screen during a game</strong>: Rotate the Go board.</li>
-            <li><span class="control-icon deck-control deck-shoulders" aria-hidden="true"></span><strong>L1 and R1</strong>: Zoom in and out.</li>
-            <li><span class="control-icon deck-control deck-l2-touch" aria-hidden="true"></span><strong>Hold L2 + use the touch screen</strong>: Move the Go board.</li>
-            <li><span class="control-icon deck-control deck-touchpad" aria-hidden="true"></span><strong>Right touch pad</strong>: Control the mouse cursor.</li>
-            <li><span class="control-icon deck-control deck-r2" aria-hidden="true"></span><strong>R2</strong>: Place a move.</li>
-        </ul>
-        <p>Dear user, AI games on Steam Deck may currently run a bit slowly. We will improve Steam Deck performance over time.</p>
-    </article>
-</main>
+<header id="top"><a href="../index.html" lang="en"><i></i>DeepBoardGO</a></header>
+<main class="book">
+<aside><a href="index.html">← All guides</a><nav><a href="#start"><span>01</span> Getting started</a>
+<a href="#desktop"><span>02</span> Mouse & Keyboard</a>
+<a href="#controller"><span>03</span> Controller · Steam Deck</a>
+<a href="#play"><span>04</span> AI Game</a>
+<a href="#watch"><span>05</span> AI vs AI</a>
+<a href="#analysis"><span>06</span> AI Analysis</a>
+<a href="#review"><span>07</span> Free play · Review and editing</a>
+<a href="#sgf"><span>08</span> SGF</a>
+<a href="#settings"><span>09</span> Advanced Board Settings</a></nav></aside>
+<article>
+<nav class="languages"><a lang="zh-Hans" href="guide_zh-Hans.html">简体中文 <span>↗</span></a><a lang="zh-Hant" href="guide_zh-Hant.html">繁體中文 <span>↗</span></a><a lang="ja" href="guide_ja.html">日本語 <span>↗</span></a><a lang="ko" href="guide_ko.html">한국어 <span>↗</span></a></nav>
+<h1>User Guide</h1>
+<details><summary>Contents · 01 — 09</summary><nav><a href="#start"><span>01</span> Getting started</a>
+<a href="#desktop"><span>02</span> Mouse & Keyboard</a>
+<a href="#controller"><span>03</span> Controller · Steam Deck</a>
+<a href="#play"><span>04</span> AI Game</a>
+<a href="#watch"><span>05</span> AI vs AI</a>
+<a href="#analysis"><span>06</span> AI Analysis</a>
+<a href="#review"><span>07</span> Free play · Review and editing</a>
+<a href="#sgf"><span>08</span> SGF</a>
+<a href="#settings"><span>09</span> Advanced Board Settings</a></nav></details>
+<section id="start">
+<h2><span>01</span> Getting started</h2>
+<p>Enter the game room to play both sides, face an AI opponent or review a saved game.</p>
+<dl>
+<div><dt>Game Room</dt><dd>Choose this from the main menu. After the greeting, click an intersection to play. If editing is off, use the edit button at the upper left.</dd></div>
+<div><dt>Left click or Space / A</dt><dd>During the greeting, press once to reveal the text and again to skip</dd></div>
+<div><dt>Game</dt><dd>AI Game · Free Style Game · AI vs AI · Open SGF</dd></div>
+<div><dt>System</dt><dd>Show Controls Help</dd></div>
+</dl>
+<a class="up" href="#top">↑ User Guide</a>
+</section>
+<section id="desktop">
+<h2><span>02</span> Mouse & Keyboard</h2>
+<p>Use the mouse on the board. Camera locks in settings limit rotation.</p>
+<dl>
+<div><dt><i class="mouse left" aria-hidden="true"></i>Left click</dt><dd>Play a stone or use the selected editing tool</dd></div>
+<div><dt><i class="mouse left" aria-hidden="true"></i>Left mouse drag</dt><dd>Orbit / rotate view</dd></div>
+<div><dt><i class="mouse right" aria-hidden="true"></i>Right mouse drag</dt><dd>Pan across the board</dd></div>
+<div><dt><i class="mouse wheel" aria-hidden="true"></i>Scroll wheel</dt><dd>Zoom in or out</dd></div>
+<div><dt><kbd class="btn-←">←</kbd> <kbd class="btn-→">→</kbd></dt><dd>Previous / next move in free play</dd></div>
+<div><dt><kbd class="btn-Space">Space</kbd></dt><dd>Next move in free play · Pause or resume AI vs AI</dd></div>
+<div><dt><kbd class="btn-Esc">Esc</kbd></dt><dd>Close the current panel or open Advanced Settings</dd></div>
+</dl>
+<a class="up" href="#top">↑ User Guide</a>
+</section>
+<section id="controller">
+<h2><span>03</span> Controller · Steam Deck</h2>
+<p>On Steam Deck use L1/R1 for LB/RB and L2/R2 for LT/RT. In the default gamepad layout, A places a stone.</p>
+<dl>
+<div><dt>D-pad / Left stick</dt><dd>Move the cursor or menu focus</dd></div>
+<div><dt><kbd class="btn-A">A</kbd></dt><dd>Show the cursor, play a stone or confirm</dd></div>
+<div><dt><kbd class="btn-B">B</kbd></dt><dd>Hide the cursor, cancel or go back</dd></div>
+<div><dt><kbd class="btn-X">X</kbd></dt><dd>Open or exit the bottom menu</dd></div>
+<div><dt><kbd class="btn-↑">↑</kbd> <kbd class="btn-↓">↓</kbd></dt><dd>Choose a submenu item, press A to use it or B to go back one level.</dd></div>
+<div><dt><kbd class="btn-LB">LB</kbd> <kbd class="btn-RB">RB</kbd></dt><dd>Switch menu groups or tabs</dd></div>
+<div><dt><kbd class="btn-Y">Y</kbd></dt><dd>Game Info</dd></div>
+<div><dt><kbd class="btn-Menu">Menu</kbd></dt><dd>Advanced Settings (ESC)</dd></div>
+<div><dt><kbd class="btn-View">View</kbd></dt><dd>Show the return-to-menu prompt. Press again to cancel.</dd></div>
+<div><dt>Adjust values</dt><dd>A to edit, arrows to adjust, A to apply, B to undo</dd></div>
+<div><dt>Right stick</dt><dd>Tilt up or down. Unlock horizontal rotation to orbit left or right.</dd></div>
+<div><dt><kbd class="btn-LT">LT</kbd> <kbd class="btn-RT">RT</kbd></dt><dd>Zoom out / in</dd></div>
+<div><dt>R3 · Press right stick</dt><dd>Recenter and restore the default view</dd></div>
+<div><dt>L3 · Press left stick</dt><dd>In free play, tap to toggle editing or hold for 0.5 s to choose a tool.</dd></div>
+<div><dt>Controls Help</dt><dd>LB/RB switch tabs · ↑ ↓ scroll · A or B close</dd></div>
+<div><dt>Steam Deck</dt><dd>With a mouse layout you can use the right trackpad as a pointer and R2 as a click if mapped. Touch controls depend on your Steam layout.</dd></div>
+<div><dt>macOS</dt><dd>When launched through Steam, the game may not detect a wired PDP Xbox controller. Mouse and keyboard remain available.</dd></div>
+</dl>
+<a class="up" href="#top">↑ User Guide</a>
+</section>
+<section id="play">
+<h2><span>04</span> AI Game</h2>
+<p>Game → AI Game → Board Size · Rule Set · Komi · AI Plays</p>
+<dl>
+<div><dt>Style</dt><dd>Human-like / AI — Choose a style first, then a rank. Try a higher kyu number for an easier game.</dd></div>
+<div><dt>Handicap Stones</dt><dd>Black starts with extra stones in a handicap game. Check komi before starting.</dd></div>
+<div><dt>Undo</dt><dd>Allow undo · Enable before starting.</dd></div>
+<div><dt>Pass</dt><dd>Two consecutive passes lead to scoring. Review the position before confirming.</dd></div>
+<div><dt>Resign</dt><dd>Confirm to end the game immediately.</dd></div>
+</dl>
+<a class="up" href="#top">↑ User Guide</a>
+</section>
+<section id="watch">
+<h2><span>05</span> AI vs AI</h2>
+<p>Game → AI vs AI — Choose each side’s style and strength independently. These shortcuts apply while watching the board.</p>
+<dl>
+<div><dt>Min interval (s) / Max interval (s)</dt><dd>Set the pace in seconds. Even without a minimum, moves are spaced at least 0.5 seconds apart.</dd></div>
+<div><dt><kbd class="btn-A">A</kbd></dt><dd>Pause or resume play</dd></div>
+<div><dt><kbd class="btn-RB">RB</kbd></dt><dd>While paused, play one move and stay paused</dd></div>
+<div><dt><kbd class="btn-B">B</kbd></dt><dd>Show or hide stone dialogue</dd></div>
+<div><dt>Hold Y for 0.5 s</dt><dd>Show or hide live estimates</dd></div>
+<div><dt>Live estimate</dt><dd>Winrate / point lead</dd></div>
+</dl>
+<a class="up" href="#top">↑ User Guide</a>
+</section>
+<section id="analysis">
+<h2><span>06</span> AI Analysis</h2>
+<p>In free play, select Analyze with a game record open. Analysis closes editing and the game tree. Turn on Move Suggestion to explore alternatives without changing the record.</p>
+<dl>
+<div><dt>Hold Y for 0.5 s</dt><dd>With moves in free play, open or start analysis. Tap for game info.</dd></div>
+<div><dt>Winrate / point lead</dt><dd>The graph previews Black’s win rate and point lead. A negative lead favors White.</dd></div>
+<div><dt><kbd class="btn-↑">↑</kbd> <kbd class="btn-↓">↓</kbd></dt><dd>↑ ↓ select a control, A confirm. B returns to the board. Select × and press A to close.</dd></div>
+<div><dt><kbd class="btn-←">←</kbd> <kbd class="btn-→">→</kbd></dt><dd>On the graph, preview a move with ← → and press A to jump. LB/RB step immediately.</dd></div>
+<div><dt>Move Suggestion</dt><dd>Hover over a suggested point to preview the variation (PV).</dd></div>
+<div><dt>Hold left click for 3 seconds</dt><dd>Hold on a suggested point to extend the variation. Release when calculation starts.</dd></div>
+<div><dt><kbd class="btn-↓">↓</kbd></dt><dd>Enable Move Suggestion and press ↓ to enter the list. Once calculation begins, release A and stay on the move.</dd></div>
+<div><dt><kbd class="btn-A">A</kbd></dt><dd>↑ ↓ Select a suggestion to loop its variation. Hold A for 3 seconds to request more moves.</dd></div>
+</dl>
+<a class="up" href="#top">↑ User Guide</a>
+</section>
+<section id="review">
+<h2><span>07</span> Free play · Review and editing</h2>
+<p>In free play, use the edit button at the upper left. Select a tool, then an intersection. Closing editing also closes the tree.</p>
+<dl>
+<div><dt>Board Annotation</dt><dd>Alternate · Triangle · Square · Circle · Letters in sequence · Numbers in sequence · Erase</dd></div>
+<div><dt><kbd class="btn-LB">LB</kbd> <kbd class="btn-RB">RB</kbd></dt><dd>Free play: previous / next move. Hold to speed up.</dd></div>
+<div><dt>L3 · Press left stick</dt><dd>In free play, tap to toggle editing or hold for 0.5 s to choose a tool.</dd></div>
+<div><dt>Editing tools</dt><dd>A selects a tool. RB opens the game tree. LB returns to tools.</dd></div>
+<div><dt>Game tree</dt><dd>← → moves · ↑ ↓ variations · A jump · B return to board</dd></div>
+</dl>
+<a class="up" href="#top">↑ User Guide</a>
+</section>
+<section id="sgf">
+<h2><span>08</span> SGF</h2>
+<p>Export your current game before loading another. The system file picker may require a mouse or keyboard.</p>
+<dl>
+<div><dt>Game → Open SGF</dt><dd>Select an .sgf file, check Game Info and confirm. Reopen analysis if needed.</dd></div>
+<div><dt>Game → Export SGF</dt><dd>The suggested file name includes the board size and date.</dd></div>
+<div><dt><kbd class="btn-←">←</kbd> <kbd class="btn-→">→</kbd></dt><dd>Previous / next move in free play</dd></div>
+</dl>
+<a class="up" href="#top">↑ User Guide</a>
+</section>
+<section id="settings">
+<h2><span>09</span> Advanced Board Settings</h2>
+<p>Esc / Menu → Advanced Board Settings</p>
+<dl>
+<div><dt>Board Set</dt><dd>Wood Type · Stone Set · Bowl Style · Board Wear</dd></div>
+<div><dt>Camera</dt><dd>Top · Angle · Low · Lock Horizontal Rotation</dd></div>
+<div><dt>System</dt><dd>Retro Graphics Mode · Fullscreen</dd></div>
+<div><dt>AI Opponent</dt><dd>Disable AI opponent dialogue</dd></div>
+<div><dt>AI Opponent → KataGo model</dt><dd>B18 · Lightweight (recommended) / B28 · Full. Applies to games and analysis the next time the engine starts.</dd></div>
+<div><dt>Controller</dt><dd>Cursor speed · Show controller hints · Controller Vibration</dd></div>
+</dl>
+<a class="up" href="#top">↑ User Guide</a>
+</section>
+<footer><a href="index.html">← All guides</a></footer>
+</article></main>
 </body>
 </html>

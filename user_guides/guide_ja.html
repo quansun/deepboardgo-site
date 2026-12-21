@@ -1,76 +1,161 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DeepBoardGO 基本操作ガイド</title>
-    <meta name="description" content="DeepBoardGO の基本的なマウス操作、AI解析操作、盤面設定のガイド。">
-    <link rel="stylesheet" href="guide_styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ユーザーガイド · DeepBoardGO</title>
+<meta name="description" content="対局室では自由に石を並べたり、AI と対局したり、保存した棋譜を検討したりできます。">
+<link rel="stylesheet" href="guide_styles.css">
 </head>
 <body>
-<main class="guide-page">
-    <nav class="language-nav" aria-label="ガイドの言語ナビゲーション">
-        <a href="index.html">すべてのガイド</a>
-        <a href="guide_en.html" lang="en">English</a>
-        <a href="guide_zh-Hans.html" lang="zh-Hans">简体中文</a>
-        <a href="guide_zh-Hant.html" lang="zh-Hant">繁體中文</a>
-        <a href="guide_ko.html" lang="ko">한국어</a>
-    </nav>
-
-    <article>
-        <h1>DeepBoardGO 基本操作ガイド</h1>
-        <p>この短いガイドでは、DeepBoardGO で対局や検討を行うときの主なマウス操作と、便利な設定を紹介します。</p>
-
-        <div class="platform-icons" aria-label="対応デスクトッププラットフォーム">
-            <span class="platform-icon platform-windows">Windows</span>
-            <span class="platform-icon platform-mac">macOS</span>
-            <span class="platform-icon platform-linux">Linux</span>
-        </div>
-
-        <h2>カメラ操作</h2>
-        <ul>
-            <li><span class="control-icon mouse-icon left-button" aria-hidden="true"><span></span></span><strong>左マウスボタンを押したままドラッグ</strong>：盤の周囲を回り込むように視点角度を変更します。</li>
-            <li><span class="control-icon mouse-icon right-button" aria-hidden="true"><span></span></span><strong>右マウスボタンを押したままドラッグ</strong>：盤面上でカメラ位置を移動します。</li>
-            <li><span class="control-icon mouse-icon wheel-button" aria-hidden="true"><span></span></span><strong>マウスホイール</strong>：ズームインまたはズームアウトします。</li>
-        </ul>
-        <p>これらの操作により、近距離の検討視点、盤全体の視点、より映画的な 3D アングルをすばやく切り替えられます。</p>
-
-        <h2>AI 解析操作</h2>
-        <p><strong>AI Analysis</strong> を有効にすると、候補手が盤面上に直接表示されます。</p>
-        <ul>
-            <li><span class="control-icon hover-stone-icon" aria-hidden="true"><span></span></span><strong>候補の石にマウスを重ねる</strong>と、その PV/後続手順をプレビューできます。</li>
-            <li><span class="control-icon mouse-icon left-button" aria-hidden="true"><span></span></span><strong>候補の石の上で左マウスボタンを押し続ける</strong>と、さらに多くの PV 手を要求できます。</li>
-            <li><span class="control-icon progress-icon" aria-hidden="true"></span>進行インジケーターが完了するまで押し続けてください。</li>
-        </ul>
-        <p>現在の局面を変えずに、特定の AI 推奨手をさらに深く確認したいときに便利です。</p>
-
-        <h2>高度な盤面設定</h2>
-        <p><strong>Advanced Board Settings</strong> を開くと、盤の見た目や表示体験をカスタマイズできます。</p>
-        <p>次のような項目を調整できます。</p>
-        <ul>
-            <li>盤のベースカラー</li>
-            <li>格子線の色</li>
-            <li>木材の種類と盤のテクスチャ</li>
-            <li>碁笥の見た目</li>
-            <li>碁石セット、厚み、間隔</li>
-            <li>盤の余白と厚み</li>
-            <li>カメラプリセット：Top、Angle、Low</li>
-            <li>照明、背景、視覚効果</li>
-        </ul>
-        <p>これらの設定を使って、研究、スクリーンショット、長時間の検討に適した快適な盤面スタイルを作成できます。</p>
-
-        <h2 class="deck-heading"><img src="steamdeck_deep_board_go.png" alt="" aria-hidden="true">Steam Deck 操作</h2>
-        <p>Deep Board Go は Steam Deck でプレイできます。</p>
-        <ul>
-            <li><span class="control-icon deck-control deck-screen-tap" aria-hidden="true"></span><strong>タッチスクリーン</strong>：メニュー項目を選択します。</li>
-            <li><span class="control-icon deck-control deck-screen-rotate" aria-hidden="true"></span><strong>対局中のタッチスクリーン</strong>：囲碁盤を回転します。</li>
-            <li><span class="control-icon deck-control deck-shoulders" aria-hidden="true"></span><strong>L1 と R1</strong>：ズームイン、ズームアウトします。</li>
-            <li><span class="control-icon deck-control deck-l2-touch" aria-hidden="true"></span><strong>L2 を押しながらタッチスクリーンを使用</strong>：囲碁盤を移動します。</li>
-            <li><span class="control-icon deck-control deck-touchpad" aria-hidden="true"></span><strong>右タッチパッド</strong>：マウスカーソルを操作します。</li>
-            <li><span class="control-icon deck-control deck-r2" aria-hidden="true"></span><strong>R2</strong>：着手します。</li>
-        </ul>
-        <p>ユーザーの皆さまへ。現在、Steam Deck での AI 対局は少し動作が遅くなる場合があります。Steam Deck でのパフォーマンスは今後改善していきます。</p>
-    </article>
-</main>
+<header id="top"><a href="../index.html" lang="en"><i></i>DeepBoardGO</a></header>
+<main class="book">
+<aside><a href="index.html">← ガイド一覧</a><nav><a href="#start"><span>01</span> はじめに</a>
+<a href="#desktop"><span>02</span> マウス・キーボード</a>
+<a href="#controller"><span>03</span> コントローラー · Steam Deck</a>
+<a href="#play"><span>04</span> AI 対局</a>
+<a href="#watch"><span>05</span> AI 同士の対局</a>
+<a href="#analysis"><span>06</span> AI 解析</a>
+<a href="#review"><span>07</span> 自由対局・検討と編集</a>
+<a href="#sgf"><span>08</span> SGF</a>
+<a href="#settings"><span>09</span> 詳細な盤面設定</a></nav></aside>
+<article>
+<nav class="languages"><a lang="en" href="guide_en.html">English <span>↗</span></a><a lang="zh-Hans" href="guide_zh-Hans.html">简体中文 <span>↗</span></a><a lang="zh-Hant" href="guide_zh-Hant.html">繁體中文 <span>↗</span></a><a lang="ko" href="guide_ko.html">한국어 <span>↗</span></a></nav>
+<h1>ユーザーガイド</h1>
+<details><summary>目次 · 01 — 09</summary><nav><a href="#start"><span>01</span> はじめに</a>
+<a href="#desktop"><span>02</span> マウス・キーボード</a>
+<a href="#controller"><span>03</span> コントローラー · Steam Deck</a>
+<a href="#play"><span>04</span> AI 対局</a>
+<a href="#watch"><span>05</span> AI 同士の対局</a>
+<a href="#analysis"><span>06</span> AI 解析</a>
+<a href="#review"><span>07</span> 自由対局・検討と編集</a>
+<a href="#sgf"><span>08</span> SGF</a>
+<a href="#settings"><span>09</span> 詳細な盤面設定</a></nav></details>
+<section id="start">
+<h2><span>01</span> はじめに</h2>
+<p>対局室では自由に石を並べたり、AI と対局したり、保存した棋譜を検討したりできます。</p>
+<dl>
+<div><dt>対局室</dt><dd>メインメニューから対局室へ。挨拶の後、交点をクリックして打ちます。編集がオフなら左上の棋譜編集ボタンで有効にします。</dd></div>
+<div><dt>左クリックまたはスペース / A</dt><dd>入室時は1回で全文表示、もう1回でスキップ</dd></div>
+<div><dt>対局</dt><dd>AI 対局 · 自由対局 · AI 同士の対局 · SGF を開く</dd></div>
+<div><dt>システム</dt><dd>操作ヘルプを表示</dd></div>
+</dl>
+<a class="up" href="#top">↑ ユーザーガイド</a>
+</section>
+<section id="desktop">
+<h2><span>02</span> マウス・キーボード</h2>
+<p>盤上でマウスを操作します。設定で回転を固定すると視点の移動が制限されます。</p>
+<dl>
+<div><dt><i class="mouse left" aria-hidden="true"></i>左クリック</dt><dd>着手・選択中の編集ツールを使用</dd></div>
+<div><dt><i class="mouse left" aria-hidden="true"></i>左ドラッグ</dt><dd>視点を回転</dd></div>
+<div><dt><i class="mouse right" aria-hidden="true"></i>右ドラッグ</dt><dd>盤面をパン</dd></div>
+<div><dt><i class="mouse wheel" aria-hidden="true"></i>マウスホイール</dt><dd>ズーム</dd></div>
+<div><dt><kbd class="btn-←">←</kbd> <kbd class="btn-→">→</kbd></dt><dd>自由対局で前の手へ／次の手へ</dd></div>
+<div><dt><kbd class="btn-スペース">スペース</kbd></dt><dd>自由対局で次の手へ、AI 同士の対局で一時停止・再開</dd></div>
+<div><dt><kbd class="btn-Esc">Esc</kbd></dt><dd>パネルを閉じる・詳細設定を開く</dd></div>
+</dl>
+<a class="up" href="#top">↑ ユーザーガイド</a>
+</section>
+<section id="controller">
+<h2><span>03</span> コントローラー · Steam Deck</h2>
+<p>Steam Deck では LB/RB は L1/R1、LT/RT は L2/R2 に相当します。標準配置では A で着手します。</p>
+<dl>
+<div><dt>方向キー / 左スティック</dt><dd>盤上のカーソル移動・メニュー選択</dd></div>
+<div><dt><kbd class="btn-A">A</kbd></dt><dd>カーソル表示・着手・決定</dd></div>
+<div><dt><kbd class="btn-B">B</kbd></dt><dd>カーソルを隠す・キャンセル・戻る</dd></div>
+<div><dt><kbd class="btn-X">X</kbd></dt><dd>下部メニューを開く・閉じる</dd></div>
+<div><dt><kbd class="btn-↑">↑</kbd> <kbd class="btn-↓">↓</kbd></dt><dd>サブメニューを選択。A で実行、B で一つ戻る</dd></div>
+<div><dt><kbd class="btn-LB">LB</kbd> <kbd class="btn-RB">RB</kbd></dt><dd>メニューグループ・タブ切り替え</dd></div>
+<div><dt><kbd class="btn-Y">Y</kbd></dt><dd>対局情報</dd></div>
+<div><dt><kbd class="btn-Menu">Menu</kbd></dt><dd>詳細設定 (ESC)</dd></div>
+<div><dt><kbd class="btn-View">View</kbd></dt><dd>メインメニューに戻る確認画面を開く。もう一度押すとキャンセル</dd></div>
+<div><dt>数値の調整</dt><dd>A で編集、方向キーで調整、A で決定、B で取消</dd></div>
+<div><dt>右スティック</dt><dd>上下で傾きを調整。水平ロック解除で左右に回転</dd></div>
+<div><dt><kbd class="btn-LT">LT</kbd> <kbd class="btn-RT">RT</kbd></dt><dd>ズームアウト / イン</dd></div>
+<div><dt>R3 · 右スティック押し込み</dt><dd>初期視点に戻して中央に配置</dd></div>
+<div><dt>L3 · 左スティック押し込み</dt><dd>自由対局で短押しで編集切替、0.5秒長押しでツール選択</dd></div>
+<div><dt>操作ヘルプ</dt><dd>LB/RB タブ切替　↑ ↓ スクロール　A・B 閉じる</dd></div>
+<div><dt>Steam Deck</dt><dd>マウス配置では右トラックパッドをポインター、R2 をクリックに割り当てられます。タッチ操作は Steam の設定によります。</dd></div>
+<div><dt>macOS</dt><dd>Steam 経由では PDP の有線 Xbox コントローラーを認識しない場合があります。マウスとキーボードも使えます。</dd></div>
+</dl>
+<a class="up" href="#top">↑ ユーザーガイド</a>
+</section>
+<section id="play">
+<h2><span>04</span> AI 対局</h2>
+<p>対局 → AI 対局 → 盤面サイズ · ルール · コミ · AI の手番</p>
+<dl>
+<div><dt>棋風</dt><dd>人間風 / AI 風 — 棋風を選んでから棋力を設定します。級の数字が大きいほど易しくなります。</dd></div>
+<div><dt>置き石</dt><dd>置碁では黒が先に石を置きます。開始前にコミを確認しましょう。</dd></div>
+<div><dt>待った</dt><dd>待ったを許可 · 開始前に有効にします。</dd></div>
+<div><dt>パス</dt><dd>双方が続けてパスすると終局処理に進みます。確定前に盤面を確認してください。</dd></div>
+<div><dt>投了</dt><dd>確認すると投了になります。</dd></div>
+</dl>
+<a class="up" href="#top">↑ ユーザーガイド</a>
+</section>
+<section id="watch">
+<h2><span>05</span> AI 同士の対局</h2>
+<p>対局 → AI 同士の対局 — 黒白それぞれの棋風と棋力を設定します。以下は観戦中の盤上操作です。</p>
+<dl>
+<div><dt>最短の着手間隔（秒） / 最長の着手間隔（秒）</dt><dd>秒単位で設定します。最短時間を指定しなくても着手間隔は最低0.5秒です。</dd></div>
+<div><dt><kbd class="btn-A">A</kbd></dt><dd>対局を一時停止・再開</dd></div>
+<div><dt><kbd class="btn-RB">RB</kbd></dt><dd>一時停止中に一手だけ進める</dd></div>
+<div><dt><kbd class="btn-B">B</kbd></dt><dd>石のセリフを表示・非表示</dd></div>
+<div><dt>Y を0.5秒長押し</dt><dd>リアルタイムの形勢判断を表示・非表示</dd></div>
+<div><dt>局面予測</dt><dd>勝率 / 目差</dd></div>
+</dl>
+<a class="up" href="#top">↑ ユーザーガイド</a>
+</section>
+<section id="analysis">
+<h2><span>06</span> AI 解析</h2>
+<p>自由対局で棋譜を開き、解析を選びます。編集と棋譜ツリーは閉じます。候補手をオンにすると棋譜を変えずに変化を確認できます。</p>
+<dl>
+<div><dt>Y を0.5秒長押し</dt><dd>自由対局で着手があれば解析を表示または開始。短押しで対局情報</dd></div>
+<div><dt>勝率 / 目差</dt><dd>グラフで黒の勝率とリードを確認できます。マイナスなら白が優勢です。</dd></div>
+<div><dt><kbd class="btn-↑">↑</kbd> <kbd class="btn-↓">↓</kbd></dt><dd>上下で項目を選び A で決定。B で盤面に戻る。閉じるには × を選んで A</dd></div>
+<div><dt><kbd class="btn-←">←</kbd> <kbd class="btn-→">→</kbd></dt><dd>グラフ上で左右にプレビュー、A で移動。LB/RB で直接一手戻る・進む</dd></div>
+<div><dt>候補手</dt><dd>候補手にカーソルを合わせると変化図（PV）が表示されます。</dd></div>
+<div><dt>左ボタンを3秒間長押し</dt><dd>盤上の候補手を長押しすると、変化図の続きを読みます。計算が始まったら離せます。</dd></div>
+<div><dt><kbd class="btn-↓">↓</kbd></dt><dd>候補手をオンにして ↓ で一覧へ。計算が始まったら A を離し、候補を変えずに待つ</dd></div>
+<div><dt><kbd class="btn-A">A</kbd></dt><dd>上下で候補手を選ぶと変化図を繰り返し再生します。A を 3 秒長押しすると続きを解析します。</dd></div>
+</dl>
+<a class="up" href="#top">↑ ユーザーガイド</a>
+</section>
+<section id="review">
+<h2><span>07</span> 自由対局・検討と編集</h2>
+<p>自由対局では左上の編集ボタンからツールを選び、交点を指定します。編集を終了すると棋譜ツリーも閉じます。</p>
+<dl>
+<div><dt>盤面注釈</dt><dd>交互 · 三角 · 四角 · 丸 · 文字を順に付ける · 数字を順に付ける · 消去</dd></div>
+<div><dt><kbd class="btn-LB">LB</kbd> <kbd class="btn-RB">RB</kbd></dt><dd>自由対局で一手戻る／進む。長押しで加速</dd></div>
+<div><dt>L3 · 左スティック押し込み</dt><dd>自由対局で短押しで編集切替、0.5秒長押しでツール選択</dd></div>
+<div><dt>棋譜編集</dt><dd>A でツールを選択、RB で棋譜ツリーへ、LB でツールに戻る</dd></div>
+<div><dt>棋譜ツリー</dt><dd>左右で手を選び、上下で変化を切り替え。A で移動、B で盤面に戻る</dd></div>
+</dl>
+<a class="up" href="#top">↑ ユーザーガイド</a>
+</section>
+<section id="sgf">
+<h2><span>08</span> SGF</h2>
+<p>別の棋譜を開く前に現在の対局を書き出してください。ファイル選択にはマウスやキーボードが必要な場合があります。</p>
+<dl>
+<div><dt>対局 → SGF を開く</dt><dd>.sgf ファイルを選び、対局情報を確認します。必要なら解析を再開します。</dd></div>
+<div><dt>対局 → SGF を書き出し</dt><dd>既定のファイル名には盤の大きさと日付が入ります。</dd></div>
+<div><dt><kbd class="btn-←">←</kbd> <kbd class="btn-→">→</kbd></dt><dd>自由対局で前の手へ／次の手へ</dd></div>
+</dl>
+<a class="up" href="#top">↑ ユーザーガイド</a>
+</section>
+<section id="settings">
+<h2><span>09</span> 詳細な盤面設定</h2>
+<p>Esc / Menu → 詳細な盤面設定</p>
+<dl>
+<div><dt>盤面セット</dt><dd>木目タイプ · 碁石セット · 碁笥スタイル · 碁盤の使用感</dd></div>
+<div><dt>カメラ</dt><dd>上面 · 斜め · 低角度 · 水平回転をロック</dd></div>
+<div><dt>システム</dt><dd>レトロ画面モード · フルスクリーン</dd></div>
+<div><dt>AI対戦相手</dt><dd>AI対戦相手のセリフを無効にする</dd></div>
+<div><dt>AI対戦相手 → KataGo モデル</dt><dd>B18 · 軽量版（推奨） / B28 · フル版. 次回のエンジン起動時から対局と解析に適用されます。</dd></div>
+<div><dt>コントローラー</dt><dd>盤上カーソルの速度 · 操作ヒントを表示 · コントローラーの振動</dd></div>
+</dl>
+<a class="up" href="#top">↑ ユーザーガイド</a>
+</section>
+<footer><a href="index.html">← ガイド一覧</a></footer>
+</article></main>
 </body>
 </html>

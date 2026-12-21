@@ -1,17 +1,51 @@
-Deep Board Go is playable on Steam Deck.
+03 Controller · Steam Deck
+On Steam Deck use L1/R1 for LB/RB and L2/R2 for LT/RT. In the default gamepad layout, A places a stone.
 
-Use the touch screen to select menu items.
+- D-pad / Left stick — Move the cursor or menu focus
+- A — Show the cursor, play a stone or confirm
+- B — Hide the cursor, cancel or go back
+- X — Open or exit the bottom menu
+- ↑ ↓ — Choose a submenu item, press A to use it or B to go back one level.
+- LB RB — Switch menu groups or tabs
+- Y — Game Info
+- Menu — Advanced Settings (ESC)
+- View — Show the return-to-menu prompt. Press again to cancel.
+- Adjust values — A to edit, arrows to adjust, A to apply, B to undo
+- Right stick — Tilt up or down. Unlock horizontal rotation to orbit left or right.
+- LT RT — Zoom out / in
+- R3 · Press right stick — Recenter and restore the default view
+- L3 · Press left stick — In free play, tap to toggle editing or hold for 0.5 s to choose a tool.
+- Controls Help — LB/RB switch tabs · ↑ ↓ scroll · A or B close
+- Steam Deck — With a mouse layout you can use the right trackpad as a pointer and R2 as a click if mapped. Touch controls depend on your Steam layout.
+- macOS — When launched through Steam, the game may not detect a wired PDP Xbox controller. Mouse and keyboard remain available.
 
-During a game, use the touch screen to rotate the Go board.
+05 AI vs AI
+Game → AI vs AI — Choose each side’s style and strength independently. These shortcuts apply while watching the board.
 
-Use L1 and R1 to zoom in and out.
+- Min interval (s) / Max interval (s) — Set the pace in seconds. Even without a minimum, moves are spaced at least 0.5 seconds apart.
+- A — Pause or resume play
+- RB — While paused, play one move and stay paused
+- B — Show or hide stone dialogue
+- Hold Y for 0.5 s — Show or hide live estimates
+- Live estimate — Winrate / point lead
 
-Hold L2 and use the touch screen to move the Go board.
+06 AI Analysis
+In free play, select Analyze with a game record open. Analysis closes editing and the game tree. Turn on Move Suggestion to explore alternatives without changing the record.
 
-Use the right touch pad to control the mouse cursor.
+- Hold Y for 0.5 s — With moves in free play, open or start analysis. Tap for game info.
+- Winrate / point lead — The graph previews Black’s win rate and point lead. A negative lead favors White.
+- ↑ ↓ — ↑ ↓ select a control, A confirm. B returns to the board. Select × and press A to close.
+- ← → — On the graph, preview a move with ← → and press A to jump. LB/RB step immediately.
+- Move Suggestion — Hover over a suggested point to preview the variation (PV).
+- Hold left click for 3 seconds — Hold on a suggested point to extend the variation. Release when calculation starts.
+- ↓ — Enable Move Suggestion and press ↓ to enter the list. Once calculation begins, release A and stay on the move.
+- A — ↑ ↓ Select a suggestion to loop its variation. Hold A for 3 seconds to request more moves.
 
-Use R2 to place a move.
+07 Free play · Review and editing
+In free play, use the edit button at the upper left. Select a tool, then an intersection. Closing editing also closes the tree.
 
-Dear User,
-
-Currently, AI Game on Steamdeck is a bit slow, we will improve the performance on Steamdeck overtime.
+- Board Annotation — Alternate · Triangle · Square · Circle · Letters in sequence · Numbers in sequence · Erase
+- LB RB — Free play: previous / next move. Hold to speed up.
+- L3 · Press left stick — In free play, tap to toggle editing or hold for 0.5 s to choose a tool.
+- Editing tools — A selects a tool. RB opens the game tree. LB returns to tools.
+- Game tree — ← → moves · ↑ ↓ variations · A jump · B return to board

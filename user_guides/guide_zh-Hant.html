@@ -1,76 +1,161 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-Hant">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DeepBoardGO 基本操作指南</title>
-    <meta name="description" content="DeepBoardGO 的基本滑鼠操作、AI 分析操作和棋盤設定指南。">
-    <link rel="stylesheet" href="guide_styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>使用指南 · DeepBoardGO</title>
+<meta name="description" content="進入對局室後，可以自由擺棋、與 AI 對局，或開啟棋譜複盤。">
+<link rel="stylesheet" href="guide_styles.css">
 </head>
 <body>
-<main class="guide-page">
-    <nav class="language-nav" aria-label="指南語言導覽">
-        <a href="index.html">所有指南</a>
-        <a href="guide_en.html" lang="en">English</a>
-        <a href="guide_zh-Hans.html" lang="zh-Hans">简体中文</a>
-        <a href="guide_ja.html" lang="ja">日本語</a>
-        <a href="guide_ko.html" lang="ko">한국어</a>
-    </nav>
-
-    <article>
-        <h1>DeepBoardGO 基本操作指南</h1>
-        <p>這份簡短指南介紹 DeepBoardGO 中用於對局和複盤的主要滑鼠操作，以及一些實用設定。</p>
-
-        <div class="platform-icons" aria-label="支援的桌面平台">
-            <span class="platform-icon platform-windows">Windows</span>
-            <span class="platform-icon platform-mac">macOS</span>
-            <span class="platform-icon platform-linux">Linux</span>
-        </div>
-
-        <h2>鏡頭控制</h2>
-        <ul>
-            <li><span class="control-icon mouse-icon left-button" aria-hidden="true"><span></span></span><strong>按住滑鼠左鍵並拖曳</strong>：改變棋盤周圍的觀看角度。</li>
-            <li><span class="control-icon mouse-icon right-button" aria-hidden="true"><span></span></span><strong>按住滑鼠右鍵並拖曳</strong>：在棋盤上方平移鏡頭位置。</li>
-            <li><span class="control-icon mouse-icon wheel-button" aria-hidden="true"><span></span></span><strong>滑鼠滾輪</strong>：放大或縮小視圖。</li>
-        </ul>
-        <p>這些操作可以讓你快速切換近距離研究視角、全盤視角，以及更具電影感的 3D 角度。</p>
-
-        <h2>AI 分析操作</h2>
-        <p>啟用 <strong>AI Analysis</strong> 後，推薦著法會直接顯示在棋盤上。</p>
-        <ul>
-            <li><span class="control-icon hover-stone-icon" aria-hidden="true"><span></span></span><strong>將滑鼠懸停在推薦棋子上</strong>，可預覽其 PV/後續變化。</li>
-            <li><span class="control-icon mouse-icon left-button" aria-hidden="true"><span></span></span><strong>在推薦棋子上按住滑鼠左鍵</strong>，可要求更多 PV 著法。</li>
-            <li><span class="control-icon progress-icon" aria-hidden="true"></span>持續按住，直到進度指示器完成。</li>
-        </ul>
-        <p>當你想深入查看某個 AI 推薦，而又不想改變目前棋盤局面時，這個功能很有用。</p>
-
-        <h2>進階棋盤設定</h2>
-        <p>開啟 <strong>Advanced Board Settings</strong>，可以自訂棋盤外觀和觀看體驗。</p>
-        <p>你可以調整以下選項：</p>
-        <ul>
-            <li>棋盤底色</li>
-            <li>格線顏色</li>
-            <li>木材類型和棋盤紋理</li>
-            <li>棋碗外觀</li>
-            <li>棋子套組、厚度和間距</li>
-            <li>棋盤邊距和厚度</li>
-            <li>鏡頭預設：俯視、斜視和低位</li>
-            <li>光照、背景和視覺效果</li>
-        </ul>
-        <p>使用這些設定，可以建立適合研究、截圖或長時間複盤的舒適棋盤風格。</p>
-
-        <h2 class="deck-heading"><img src="steamdeck_deep_board_go.png" alt="" aria-hidden="true">Steam Deck 操作</h2>
-        <p>Deep Board Go 可以在 Steam Deck 上遊玩。</p>
-        <ul>
-            <li><span class="control-icon deck-control deck-screen-tap" aria-hidden="true"></span><strong>觸控螢幕</strong>：選擇選單項目。</li>
-            <li><span class="control-icon deck-control deck-screen-rotate" aria-hidden="true"></span><strong>對局中使用觸控螢幕</strong>：旋轉圍棋棋盤。</li>
-            <li><span class="control-icon deck-control deck-shoulders" aria-hidden="true"></span><strong>L1 和 R1</strong>：放大和縮小視圖。</li>
-            <li><span class="control-icon deck-control deck-l2-touch" aria-hidden="true"></span><strong>按住 L2 並使用觸控螢幕</strong>：移動圍棋棋盤。</li>
-            <li><span class="control-icon deck-control deck-touchpad" aria-hidden="true"></span><strong>右觸控板</strong>：控制滑鼠游標。</li>
-            <li><span class="control-icon deck-control deck-r2" aria-hidden="true"></span><strong>R2</strong>：落子。</li>
-        </ul>
-        <p>親愛的使用者，目前 Steam Deck 上的 AI 對局可能會有些慢。我們會逐步改善 Steam Deck 效能。</p>
-    </article>
-</main>
+<header id="top"><a href="../index.html" lang="en"><i></i>DeepBoardGO</a></header>
+<main class="book">
+<aside><a href="index.html">← 全部指南</a><nav><a href="#start"><span>01</span> 快速入門</a>
+<a href="#desktop"><span>02</span> 滑鼠與鍵盤</a>
+<a href="#controller"><span>03</span> 控制器 · Steam Deck</a>
+<a href="#play"><span>04</span> 與 AI 對局</a>
+<a href="#watch"><span>05</span> AI 對 AI 對局</a>
+<a href="#analysis"><span>06</span> AI 分析</a>
+<a href="#review"><span>07</span> 自由對局 · 復盤與編輯</a>
+<a href="#sgf"><span>08</span> SGF</a>
+<a href="#settings"><span>09</span> 更多棋盤設定選項</a></nav></aside>
+<article>
+<nav class="languages"><a lang="en" href="guide_en.html">English <span>↗</span></a><a lang="zh-Hans" href="guide_zh-Hans.html">简体中文 <span>↗</span></a><a lang="ja" href="guide_ja.html">日本語 <span>↗</span></a><a lang="ko" href="guide_ko.html">한국어 <span>↗</span></a></nav>
+<h1>使用指南</h1>
+<details><summary>章節目錄 · 01 — 09</summary><nav><a href="#start"><span>01</span> 快速入門</a>
+<a href="#desktop"><span>02</span> 滑鼠與鍵盤</a>
+<a href="#controller"><span>03</span> 控制器 · Steam Deck</a>
+<a href="#play"><span>04</span> 與 AI 對局</a>
+<a href="#watch"><span>05</span> AI 對 AI 對局</a>
+<a href="#analysis"><span>06</span> AI 分析</a>
+<a href="#review"><span>07</span> 自由對局 · 復盤與編輯</a>
+<a href="#sgf"><span>08</span> SGF</a>
+<a href="#settings"><span>09</span> 更多棋盤設定選項</a></nav></details>
+<section id="start">
+<h2><span>01</span> 快速入門</h2>
+<p>進入對局室後，可以自由擺棋、與 AI 對局，或開啟棋譜複盤。</p>
+<dl>
+<div><dt>對局室</dt><dd>在主選單選擇對局室。問候結束後點擊交叉點落子。若編輯已關閉，點擊左上角的棋譜編輯按鈕。</dd></div>
+<div><dt>按一下左鍵或空白鍵 / A</dt><dd>開場時按一次顯示完整對白，再按一次略過</dd></div>
+<div><dt>對局</dt><dd>與 AI 對局 · 自由對局 · AI 對 AI 對局 · 開啟 SGF</dd></div>
+<div><dt>系統</dt><dd>顯示操作說明</dd></div>
+</dl>
+<a class="up" href="#top">↑ 使用指南</a>
+</section>
+<section id="desktop">
+<h2><span>02</span> 滑鼠與鍵盤</h2>
+<p>在棋盤上操作滑鼠。設定中的旋轉鎖定會限制鏡頭方向。</p>
+<dl>
+<div><dt><i class="mouse left" aria-hidden="true"></i>按一下左鍵</dt><dd>落子或使用目前的編輯工具</dd></div>
+<div><dt><i class="mouse left" aria-hidden="true"></i>左鍵拖曳</dt><dd>旋轉視角</dd></div>
+<div><dt><i class="mouse right" aria-hidden="true"></i>右鍵拖曳</dt><dd>平移棋盤</dd></div>
+<div><dt><i class="mouse wheel" aria-hidden="true"></i>滾輪</dt><dd>縮放</dd></div>
+<div><dt><kbd class="btn-←">←</kbd> <kbd class="btn-→">→</kbd></dt><dd>自由對局中退一手 / 進一手</dd></div>
+<div><dt><kbd class="btn-空白鍵">空白鍵</kbd></dt><dd>自由對局前進一手，AI 對 AI 時暫停或繼續</dd></div>
+<div><dt><kbd class="btn-Esc">Esc</kbd></dt><dd>關閉目前面板或開啟進階設定</dd></div>
+</dl>
+<a class="up" href="#top">↑ 使用指南</a>
+</section>
+<section id="controller">
+<h2><span>03</span> 控制器 · Steam Deck</h2>
+<p>Steam Deck 的 L1/R1 對應 LB/RB，L2/R2 對應 LT/RT。預設手把配置用 A 落子。</p>
+<dl>
+<div><dt>方向鍵 / 左搖桿</dt><dd>移動棋盤游標或選擇選單項目</dd></div>
+<div><dt><kbd class="btn-A">A</kbd></dt><dd>顯示游標、落子或確認選擇</dd></div>
+<div><dt><kbd class="btn-B">B</kbd></dt><dd>隱藏游標、取消或返回上一層</dd></div>
+<div><dt><kbd class="btn-X">X</kbd></dt><dd>開啟或離開底部選單</dd></div>
+<div><dt><kbd class="btn-↑">↑</kbd> <kbd class="btn-↓">↓</kbd></dt><dd>上下選擇子選單項目，A 執行，B 逐層返回</dd></div>
+<div><dt><kbd class="btn-LB">LB</kbd> <kbd class="btn-RB">RB</kbd></dt><dd>切換選單群組或分頁</dd></div>
+<div><dt><kbd class="btn-Y">Y</kbd></dt><dd>對局資訊</dd></div>
+<div><dt><kbd class="btn-Menu">Menu</kbd></dt><dd>進階設定 (ESC)</dd></div>
+<div><dt><kbd class="btn-View">View</kbd></dt><dd>開啟返回主選單確認視窗，再按一次取消</dd></div>
+<div><dt>數值調整</dt><dd>A 進入編輯，方向鍵調整，A 確認，B 復原</dd></div>
+<div><dt>右搖桿</dt><dd>上下調整俯仰。關閉水平鎖定後可左右環繞</dd></div>
+<div><dt><kbd class="btn-LT">LT</kbd> <kbd class="btn-RT">RT</kbd></dt><dd>拉遠 / 拉近</dd></div>
+<div><dt>R3 · 按下右搖桿</dt><dd>恢復預設視角並置中</dd></div>
+<div><dt>L3 · 按下左搖桿</dt><dd>自由對局中短按切換編輯，長按 0.5 秒選擇工具</dd></div>
+<div><dt>鏡頭操作說明</dt><dd>LB/RB 切換分頁　↑ ↓ 捲動　A 或 B 關閉</dd></div>
+<div><dt>Steam Deck</dt><dd>滑鼠配置下可將右觸控板設為指標，R2 設為點擊。觸控操作依 Steam 配置而定。</dd></div>
+<div><dt>macOS</dt><dd>從 Steam 啟動時可能無法辨識 PDP 有線 Xbox 手把，仍可使用滑鼠與鍵盤。</dd></div>
+</dl>
+<a class="up" href="#top">↑ 使用指南</a>
+</section>
+<section id="play">
+<h2><span>04</span> 與 AI 對局</h2>
+<p>對局 → 與 AI 對局 → 棋盤大小 · 規則 · 貼目 · AI 執子</p>
+<dl>
+<div><dt>棋風</dt><dd>擬人棋風 / AI 棋風 — 先選棋風，再選棋力。想降低難度，可從較大的 K 級數字開始。</dd></div>
+<div><dt>讓子</dt><dd>讓子棋中黑方先擺讓子。開始前請核對貼目。</dd></div>
+<div><dt>悔棋</dt><dd>允許悔棋 · 開局前開啟。</dd></div>
+<div><dt>停一手</dt><dd>雙方連續停一手後進入數目，確認前請檢查局面。</dd></div>
+<div><dt>認輸</dt><dd>確認後以認輸結束對局。</dd></div>
+</dl>
+<a class="up" href="#top">↑ 使用指南</a>
+</section>
+<section id="watch">
+<h2><span>05</span> AI 對 AI 對局</h2>
+<p>對局 → AI 對 AI 對局 — 分別設定黑白雙方的棋風和棋力。以下快捷鍵在觀戰棋盤上生效。</p>
+<dl>
+<div><dt>最短落子間隔（秒） / 最長落子間隔（秒）</dt><dd>以秒設定節奏。不設最短時間時，落子仍至少間隔 0.5 秒。</dd></div>
+<div><dt><kbd class="btn-A">A</kbd></dt><dd>暫停或繼續對局</dd></div>
+<div><dt><kbd class="btn-RB">RB</kbd></dt><dd>暫停時走一手，走完仍保持暫停</dd></div>
+<div><dt><kbd class="btn-B">B</kbd></dt><dd>顯示或隱藏棋子對白</dd></div>
+<div><dt>長按 Y 0.5 秒</dt><dd>顯示或隱藏即時估算</dd></div>
+<div><dt>即時估算</dt><dd>勝率 / 目數領先</dd></div>
+</dl>
+<a class="up" href="#top">↑ 使用指南</a>
+</section>
+<section id="analysis">
+<h2><span>06</span> AI 分析</h2>
+<p>自由對局中開啟棋譜後選擇分析。開始分析會關閉編輯和棋譜樹。開啟選點建議即可預覽變化，不改變棋譜。</p>
+<dl>
+<div><dt>長按 Y 0.5 秒</dt><dd>自由對局中有棋譜時開啟或啟動分析。短按查看對局資訊。</dd></div>
+<div><dt>勝率 / 目數領先</dt><dd>曲線預覽黑方勝率與領先目數，負數表示白方領先。</dd></div>
+<div><dt><kbd class="btn-↑">↑</kbd> <kbd class="btn-↓">↓</kbd></dt><dd>上下選擇控制項，A 確認。B 返回棋盤並保留面板，選取 × 按 A 關閉。</dd></div>
+<div><dt><kbd class="btn-←">←</kbd> <kbd class="btn-→">→</kbd></dt><dd>曲線上左右預覽，A 跳至該手。LB/RB 直接前後走一手。</dd></div>
+<div><dt>落點建議</dt><dd>將滑鼠停在候選點上預覽變化圖（PV）。</dd></div>
+<div><dt>長按左鍵 3 秒</dt><dd>在棋盤的建議落點上長按，取得更多變化。顯示「計算中」後即可放開。</dd></div>
+<div><dt><kbd class="btn-↓">↓</kbd></dt><dd>開啟選點建議後按 ↓ 進入清單。顯示計算中時即可放開 A，保持選取等待結果。</dd></div>
+<div><dt><kbd class="btn-A">A</kbd></dt><dd>上下選擇候選手，自動循環播放變化圖。長按 A 鍵 3 秒取得更多後續手。</dd></div>
+</dl>
+<a class="up" href="#top">↑ 使用指南</a>
+</section>
+<section id="review">
+<h2><span>07</span> 自由對局 · 復盤與編輯</h2>
+<p>自由對局中點擊左上角棋譜編輯按鈕，選工具後點擊交叉點。關閉編輯也會收起棋譜樹。</p>
+<dl>
+<div><dt>標註工具</dt><dd>交替 · 三角 · 方塊 · 圓圈 · 依次標註字母 · 依次標註數字 · 擦除</dd></div>
+<div><dt><kbd class="btn-LB">LB</kbd> <kbd class="btn-RB">RB</kbd></dt><dd>自由對局中後退 / 前進一手，長按加速瀏覽</dd></div>
+<div><dt>L3 · 按下左搖桿</dt><dd>自由對局中短按切換編輯，長按 0.5 秒選擇工具</dd></div>
+<div><dt>棋譜編輯</dt><dd>A 選擇工具，RB 進入棋譜樹，LB 返回工具面板</dd></div>
+<div><dt>棋譜樹</dt><dd>左右選手數，上下切換分支，A 跳轉，B 返回棋盤</dd></div>
+</dl>
+<a class="up" href="#top">↑ 使用指南</a>
+</section>
+<section id="sgf">
+<h2><span>08</span> SGF</h2>
+<p>開啟其他棋譜前先匯出目前對局。系統檔案選擇器可能需要滑鼠或鍵盤。</p>
+<dl>
+<div><dt>對局 → 開啟 SGF</dt><dd>選擇 .sgf 檔案，核對對局資訊並確認。需要時重新開啟分析。</dd></div>
+<div><dt>對局 → 匯出 SGF</dt><dd>預設檔名包含棋盤大小和日期。</dd></div>
+<div><dt><kbd class="btn-←">←</kbd> <kbd class="btn-→">→</kbd></dt><dd>自由對局中退一手 / 進一手</dd></div>
+</dl>
+<a class="up" href="#top">↑ 使用指南</a>
+</section>
+<section id="settings">
+<h2><span>09</span> 更多棋盤設定選項</h2>
+<p>Esc / Menu → 更多棋盤設定選項</p>
+<dl>
+<div><dt>棋盤樣式</dt><dd>木紋類型 · 棋子套裝 · 棋罐樣式 · 棋盤使用痕跡</dd></div>
+<div><dt>鏡頭</dt><dd>俯視 · 斜角 · 低角度 · 鎖定水平旋轉</dd></div>
+<div><dt>系統</dt><dd>復古畫面模式 · 全螢幕</dd></div>
+<div><dt>AI 對手</dt><dd>關閉 AI 對手對白</dd></div>
+<div><dt>AI 對手 → KataGo 模型</dt><dd>B18 · 輕量版（推薦） / B28 · 完整版. 下次啟動引擎時生效，適用於對局和分析。</dd></div>
+<div><dt>控制器</dt><dd>棋盤游標移動速度 · 顯示控制器操作提示 · 控制器震動</dd></div>
+</dl>
+<a class="up" href="#top">↑ 使用指南</a>
+</section>
+<footer><a href="index.html">← 全部指南</a></footer>
+</article></main>
 </body>
 </html>
