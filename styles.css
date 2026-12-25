@@ -236,13 +236,6 @@ p {
     background: rgba(255, 255, 255, 0.2);
 }
 
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    justify-content: center;
-    gap: 1rem;
-}
-
 .gallery img {
     width: 100%;
     height: auto;
@@ -293,11 +286,18 @@ body.modal-open {
     align-items: center;
 }
 
-.lightbox img {
+.lightbox-scroll {
     width: 100%;
-    height: auto;
     max-height: 80vh;
-    object-fit: contain;
+    overflow: auto;
+    border-radius: 16px;
+}
+
+.lightbox img {
+    display: block;
+    width: 100%;
+    min-width: 900px;
+    height: auto;
     border-radius: 16px;
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
 }
@@ -653,10 +653,6 @@ body.modal-open {
 @media (max-width: 540px) {
     body {
         padding: 1.25rem 1rem 2rem;
-    }
-
-    .gallery {
-        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     }
 
     .hero-image {

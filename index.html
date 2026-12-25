@@ -141,15 +141,9 @@
     <section class="screenshots">
         <h2>In-game Screenshots</h2>
         <div class="gallery">
-            <img src="images/screenshot_010.png" alt="DeepBoardGo 3D Go Chinese Style Go Set" loading="lazy">
-            <img src="images/screenshot_009.png" alt="DeepBoardGo 3D Go Chinese Style Go Stone Set" loading="lazy">
-            <img src="images/screenshot_001.png" alt="DeepBoardGo 3D Go Japanese Kaya Go Board" loading="lazy">
-            <img src="images/screenshot_011.png" alt="DeepBoardGo 3D Go Japanese Kaya Floor Go Board" loading="lazy">
-            <img src="images/screenshot_003.png" alt="DeepBoardGo 3D Go Japanese Kaya Go Board 9x9" loading="lazy">
-            <img src="images/screenshot_004.png" alt="DeepBoardGo 3D 9x9 Scoring" loading="lazy">
-            <img src="images/screenshot_005.png" alt="DeepBoardGo 3D 13x13 Game Review" loading="lazy">
-            <img src="images/screenshot_006.png" alt="DeepBoardGo 3D Zoom in" loading="lazy">
-            <img src="images/screenshot_012.png" alt="DeepBoardGo 3D Go 9x9 AI Move Suggestions" loading="lazy">
+            <img src="images/screenshots_2026_12_24/Contact-Sheet.jpg"
+                 width="1298" height="1836" loading="lazy"
+                 alt="Ten Deep Board Go screenshots showing 3D boards, stones, opponents and game analysis">
         </div>
     </section>
 
@@ -280,7 +274,7 @@
 <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Screenshot preview">
     <div class="lightbox-content" role="document">
         <button class="lightbox-close" type="button" aria-label="Close preview">×</button>
-        <img id="lightbox-image" alt="">
+        <div class="lightbox-scroll"><img id="lightbox-image" alt=""></div>
         <p class="lightbox-caption" id="lightbox-caption"></p>
     </div>
 </div>
@@ -314,6 +308,7 @@
     });
 
     const openLightbox = (img) => {
+        lightboxImage.parentElement.scrollTo(0, 0);
         lightboxImage.src = img.src;
         lightboxImage.alt = img.alt || "";
         lightboxCaption.textContent = img.alt || "";
