@@ -165,6 +165,7 @@ p {
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
 }
 
+.featured-video,
 .screenshots {
     width: min(1100px, 100%);
     display: flex;
@@ -175,6 +176,21 @@ p {
     padding: 0 0.5rem;
 }
 
+.featured-video iframe {
+    width: min(900px, 100%);
+    aspect-ratio: 16 / 9;
+    margin: auto;
+    border: 0;
+    border-radius: 14px;
+    background: #000;
+}
+
+.featured-video a {
+    align-self: center;
+    color: #eee;
+}
+
+.featured-video h2,
 .screenshots h2 {
     margin: 0;
     font-size: clamp(1.6rem, 2vw + 1rem, 2.1rem);
